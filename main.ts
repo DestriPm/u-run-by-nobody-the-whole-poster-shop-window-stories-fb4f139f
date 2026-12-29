@@ -5,7 +5,7 @@
     <title>Shop Window Stories</title>
     <style>
         body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; background: #f0f0f0; }
-        #poster { background: white; padding: 130px; border: 1px solid #ccc; box-shadow: 0 0 10px rgba(0,0,0,0.1); text-align: center; }
+        #poster { background: white; padding: 140px; border: 1px solid #ccc; box-shadow: 0 0 10px rgba(0,0,0,0.1); text-align: center; }
     </style>
 </head>
 <body>
