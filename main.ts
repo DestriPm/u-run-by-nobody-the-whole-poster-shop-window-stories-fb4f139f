@@ -15,7 +15,7 @@
         <button onclick="changeStory()">Show Next</button>
     </div>
     <script>
-        const stories = ["The baker left a note in the window.", "A stray cat watches the reflection.", "The mannequin seems to have moved."];
+        const stories = ["The shop window is a screen.","The baker left a note in the window.", "A stray cat watches the reflection.", "The mannequin seems to have moved."];
         function changeStory() {
             document.getElementById('story').innerText = stories[Math.floor(Math.random() * stories.length)];
         }
